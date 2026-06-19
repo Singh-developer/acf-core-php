@@ -1,0 +1,16 @@
+{
+    "name": "growtech/acf-core-php",
+    "description": "Advanced Custom Fields for Core PHP — dynamic custom field management for non-WordPress PHP applications.",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": ">=7.4",
+        "ext-pdo": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "ACF\\": "src/"
+        }
+    }
+}
